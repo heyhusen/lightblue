@@ -13,7 +13,6 @@ modules:
 
         # Gnome Extension
         - gnome-shell-extension-appindicator
-        - gnome-shell-extension-blur-my-shell
         - gnome-shell-extension-no-overview
         - gnome-shell-extension-gsconnect
     remove:
