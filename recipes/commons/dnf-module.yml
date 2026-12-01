@@ -17,7 +17,6 @@ modules:
       copr:
         - dejan/lazygit
         - lihaohong/yazi
-        - rivenirvana/lazydocker
       nonfree: rpmfusion
       cleanup: true
     optfix:
@@ -32,8 +31,6 @@ modules:
         - bat
         - starship
         - fastfetch
-        - docker
-        - docker-compose
         - helix
         - chezmoi
         - zoxide
@@ -45,7 +42,6 @@ modules:
         - resvg
         - eza
         - btop
-        - lazydocker
         - zellij
         - darkman
         - kubectl
