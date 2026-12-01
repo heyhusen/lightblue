@@ -34,7 +34,6 @@ bootable container. Use at your own risk.
 - Install `helix` as main text editor, also `zed`, `sublime-text` and `vscode`
   for heavier task
 - Install `mise` for manage per project tools
-- Install `docker` and `compose` for devcontainer
 - Replace `firefox` with `zen` as main browser
 - Install Noto Sans and JetBrains Mono Nerd Font
 - Apply Tokyo Night theme to every app (if it possible)
@@ -70,12 +69,6 @@ This step is optional, but mandatory for me. You only need to run it once.
 
 ```sh
 sudo usermod --shell /usr/bin/fish $USER
-```
-
-#### Allow docker to run without sudo
-
-```sh
-sudo usermod -aG docker $USER
 ```
 
 > After that, restart your device.
