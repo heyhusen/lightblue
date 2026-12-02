@@ -37,6 +37,7 @@ modules:
         - mise
         - lazygit
         - yazi
+        - unrar
         - ripgrep
         - fd-find
         - resvg
