@@ -68,7 +68,7 @@ modules:
   - type: script
     snippets:
       - "wget -q -O - https://raw.githubusercontent.com/k3d-io/k3d/main/install.sh | K3D_INSTALL_DIR=/usr/bin bash"
-      - "curl -fsSL https://github.com/aaif-goose/goose/releases/download/stable/download_cli.sh | CONFIGURE=false GOOSE_BIN_DIR=/usr/bin bash"
+      - "curl -sL https://agentgateway.dev/install | AGENTGATEWAY_INSTALL_DIR=/usr/bin bash"
 
   # Desktop Entry
   - type: files
