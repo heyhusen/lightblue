@@ -35,6 +35,7 @@ jobs:
           # !! Add your recipes here
           - recipe-gnome.yml
           - recipe-hyprland.yml
+          - recipe-cosmic.yml
 
     steps:
       - name: Checkout repository
@@ -64,6 +65,7 @@ jobs:
         name:
           - lightblue
           - lightblue-hyprland
+          - lightblue-cosmic
 
     steps:
       - name: Checkout repository

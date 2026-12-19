@@ -3,7 +3,7 @@
 name: lightblue-hyprland
 description: My customized immutable system based on Fedora Atomic.
 
-base-image: ghcr.io/ublue-os/base-main
+base-image: ghcr.io/blue-build/base-images/fedora-base
 image-version: 45
 
 modules:
