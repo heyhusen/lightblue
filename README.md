@@ -25,7 +25,7 @@ bootable container. Use at your own risk.
 | Image                                      | Base                                         | DE / TWM  | GPU                  |
 | ------------------------------------------ | -------------------------------------------- | --------- | -------------------- |
 | ghcr.io/heyhusen/lightblue                 | ghcr.io/ublue-os/silverblue-main             | Gnome     | AMD / Intel          |
-| ghcr.io/heyhusen/lightblue-hyprland        | ghcr.io/ublue-os/base-main                   | Hyprland  | AMD / Intel          |
+| ghcr.io/heyhusen/lightblue-hyprland        | ghcr.io/blue-build/base-images/fedora-base   | Hyprland  | AMD / Intel          |
 | ghcr.io/heyhusen/lightblue-cosmic          | ghcr.io/blue-build/base-images/fedora-cosmic | Cosmic    | AMD / Intel          |
 
 ## Features
