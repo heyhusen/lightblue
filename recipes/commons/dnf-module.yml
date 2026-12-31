@@ -58,6 +58,7 @@ modules:
         - tableplus
         - sublime-text
         - https://app.gitbutler.com/downloads/release/linux/x86_64/rpm
+        - https://winc.si/releases/Winc-0.4.0-linux-x64.rpm
     remove:
       packages:
         - fedora-third-party
