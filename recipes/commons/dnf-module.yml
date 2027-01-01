@@ -15,7 +15,6 @@ modules:
         - https://yum.tableplus.com/rpm/x86_64/tableplus.repo
         - https://download.sublimetext.com/rpm/stable/x86_64/sublime-text.repo
       copr:
-        - dejan/lazygit
         - lihaohong/yazi
       nonfree: rpmfusion
       cleanup: true
@@ -57,7 +56,6 @@ modules:
         - zed
         - tableplus
         - sublime-text
-        - https://app.gitbutler.com/downloads/release/linux/x86_64/rpm
         - https://winc.si/releases/Winc-0.4.0-linux-x64.rpm
     remove:
       packages:
